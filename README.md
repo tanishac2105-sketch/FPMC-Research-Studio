@@ -7,11 +7,9 @@ A sequential recommendation system based on Factorized Personalized Markov Chain
 **Project Title:** Implementation and Experimental Analysis of Factorized Personalized Markov Chains (FPMC) for Next-Basket Recommendation
 
 **Team Members:**
-- Manya Arora (EN23CS301597)
-- Mariya Mirza (EN23CS301599)
-- Manvi Agrawal (EN23CS301596)
+- Tanisha Choudhary(EN23CS3011060)
 
-**Project Guide:** Prof. Sonal Modh  
+**Project Guide:** Prof. Nilesh Agrawal  
 **Institution:** Medi-Caps University, Indore
 
 ---
