@@ -127,7 +127,7 @@ FPMC-Research-Studio/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/manya-76767/FPMC-Research-Studio.git
+git clone https://github.com/tanishac2105-sketch/FPMC-Research-Studio.git
 cd FPMC-Research-Studio
 ```
 
